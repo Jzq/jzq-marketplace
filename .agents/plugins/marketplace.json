@@ -1,0 +1,13 @@
+{
+  "name": "jzq-marketplace",
+  "interface": { "displayName": "Jzq Plugin Marketplace" },
+  "plugins": [
+    {
+      "name": "dev-flow",
+      "source": { "source": "url", "url": "https://github.com/Jzq/opsx-workflow.git" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools",
+      "interface": { "displayName": "OpsX Five-Phase Workflow" }
+    }
+  ]
+}
