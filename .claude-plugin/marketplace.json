@@ -1,7 +1,7 @@
 {
   "name": "jzq-marketplace",
   "displayName": "Jzq Plugin Marketplace",
-  "description": "Claude Code plugins by jizhiqiang",
+  "description": "Plugins for Claude Code and Codex by jizhiqiang",
   "owner": {
     "name": "jizhiqiang"
   },
@@ -9,8 +9,8 @@
     {
       "name": "dev-flow",
       "displayName": "OpsX Five-Phase Workflow",
-      "description": "Config-driven five-phase automated development workflow for Claude Code. Phase detection, operation guards, and dangerous command interception.",
-      "version": "2.0.9",
+      "description": "Config-driven five-phase development workflow for Claude Code and Codex. Phase detection, operation guards, and dangerous command interception.",
+      "version": "2.2.0",
       "source": {
         "source": "github",
         "repo": "Jzq/opsx-workflow"
@@ -23,7 +23,9 @@
         "phase-guard",
         "workflow",
         "hooks",
-        "config-driven"
+        "config-driven",
+        "codex",
+        "openspec"
       ]
     }
   ]
